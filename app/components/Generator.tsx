@@ -60,7 +60,10 @@ export default function Generator() {
     if (!raw) return;
     const seed = parseInt(raw, 36);
     if (!Number.isFinite(seed)) return;
-    settle(seed >>> 0);
+    // The page is prerendered without the query string, so this has to wait
+    // until after hydration.
+    const frame = requestAnimationFrame(() => settle(seed >>> 0));
+    return () => cancelAnimationFrame(frame);
   }, [settle]);
 
   const clearTimers = () => {
