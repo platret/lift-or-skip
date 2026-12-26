@@ -91,7 +91,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="mt-auto flex flex-col items-center justify-between gap-4 border-t py-8 text-center sm:flex-row sm:text-left" style={{ borderColor: "var(--line)" }}>
         <p className="max-w-md font-mono text-[11px] leading-relaxed text-mute">
-          Not medical advice. Obviously. If it's a real injury or a fever, the verdict is
+          Not medical advice. Obviously. If it&apos;s a real injury or a fever, the verdict is
           SKIP and you should listen to it.
         </p>
         <a
